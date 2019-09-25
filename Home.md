@@ -1,4 +1,4 @@
-# CTU FEL Communicattion Security Class
+# CTU FEL Communication Security Class
 
 ## Introduction
 
