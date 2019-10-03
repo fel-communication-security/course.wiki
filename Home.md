@@ -23,6 +23,8 @@ We teach in blocks. Due to the fact that all teachers are security practitioners
 Reading: [What is SE?](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c01.pdf)
 Additional reading: [Opponent modelling](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch2-sep16.pdf)
 
+[Some things never change](https://www.cs.virginia.edu/~evans/cs551/saltzer/) Thanks to U of Virginia for maintaining this foundational paper.
+
 ### Protocols 1
 
 First introduction into security protocols, so that we can start introducing Cryptography in the next block. We actually split the protocols block into two parts, and this is the easy one.
