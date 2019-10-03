@@ -31,6 +31,13 @@ Authentication, passwords, ...
 
 Reading: [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c03.pdf)
 
+Additional Resources: 
+
+[ArsTechnica Car Theft](http://arstechnica.co.uk/cars/2015/06/mysterious-car-burglaries-signal-amplification-or-brute-force-hacking/)
+[KU Leuven Blog about the paper](https://www.esat.kuleuven.be/cosic/fast-furious-and-insecure-passive-keyless-entry-and-start-in-modern-supercars/)
+
+Note that the topic of attacks on car authentication is treated in the third edition chapter on [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch4-sep16.pdf) 
+
 ### Cryptography
 
 (to be completed as we go)
