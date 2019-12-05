@@ -43,15 +43,27 @@ Note that the topic of attacks on car authentication is treated in the third edi
 
 ### Cryptography
 
-(to be completed as we go)
+We will rely on Anderson again (and by now, you should have guessed that buying the book would be an excellent idea...)
+
+[Security Engineering, 3rd edition, Chapter 5](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch5-oct12.pdf)
+
+For nitty-gritty details and excellent presentation of traditional algorithms, Menezes is still my preferred reference. **BEWARE**: It is almost 20 years old by now! 
+
+[Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
 
 ### Protocols 2 
 
-(to be completed as we go)
+Reading - second half of the chapter: [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c03.pdf)
 
 ### TLS & Family
 
-(to be completed as we go)
+Unlike the above sections, the information about TLS provided by Security Engineering is bit lightweight. That is actually perfectly fine for a reference textbook, but we will rely on some additional details.
+
+Please, consider the excellent resource below:
+
+[TLS 1.2 Anatomy](https://tls.ulfheim.net/)
+[TLS 1.3 Anatomy](https://tls13.ulfheim.net/)
+
 
 ### GSM/3G/LTE Security Protocols
 
