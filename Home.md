@@ -62,6 +62,7 @@ Unlike the above sections, the information about TLS provided by Security Engine
 Please, consider the excellent resource below:
 
 [TLS 1.2 Anatomy](https://tls.ulfheim.net/)
+
 [TLS 1.3 Anatomy](https://tls13.ulfheim.net/)
 
 
