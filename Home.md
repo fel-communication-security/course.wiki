@@ -78,7 +78,7 @@ Please, consider the excellent resource below:
 
 (to be completed as we go)
 
-## Lecture Plan
+## Labs Plan
 
 Labs are taught and evaluated in the block system. You will enjoy four blocks, each with a different teacher, but all of them coordinated and supervised by Tomas Komarek.
 
@@ -89,3 +89,16 @@ Block 2: Web server security
 Block 3: Passwords and hashes
 
 Block 4: Blockchain and Bitcoin
+
+
+## Grading
+
+I agree with Paul Graham's opinion on grading and exams. At this point of your scholarship, your focus should be on learning and self-improvement, not grades (or free time...). 
+
+Each student must finish all 4 lab blocks to the satisfaction of the instructor teaching the lab block to get the "zapocet", a necessary pre-condition of the exam.
+
+Baseline grading is very simple - each of the labs is evaluated on the 25 point scale. Extra points for the activity during lectures and/or extra effort during labs are added on top. The sum is then converted to lab grade using the standard CTU metrics. 
+
+Each student can then either accept the lab grade as hers/his grade for the course, or can volunteer for additional theoretical exam covering the theoretical part of the course. The resulting grade is then an average of the lab grade and the exam performance. Please, expect the (successful) exam to take at least 4-6 hours of work.
+
+We have no tolerance to people who get caught cheating - this is a security class after all. If you get caught cheating, you will be failed and reported to the FEE administration.
