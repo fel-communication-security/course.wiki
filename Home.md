@@ -72,7 +72,8 @@ Please, consider the excellent resource below:
 
 ### Blockchain and Cryptocurrencies 
 
-(to be completed as we go)
+The class on crypto-currencies is based on "Mastering Bitcoin" from Andreas Antonopoulos. Obviously, we can't fit the whole book into a 90-minute long lecture, but the essentials of (bitcoin) blockchain are really well covered in the book and the text can still be recommended as the best introduction for undergraduate-level self study.
+
 
 ### Web Server Security
 
