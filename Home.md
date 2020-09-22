@@ -92,7 +92,7 @@ Block 1: Basic crypto and side channel attacks. In this block, we will use your 
 
 Block 2: Web server security
 
-Block 3: Passwords and hashes
+Block 3: TLS Security
 
 Block 4: Blockchain and Bitcoin
 
