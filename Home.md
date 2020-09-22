@@ -10,11 +10,25 @@ Pull requests with improvements and additional materials from students are appre
 
 I (Martin) don't like to use slides to convey complex and fragile information, where a little bit of mis-understanding can render a whole lot of work meaningless. Security falls squarely in this bucket. Therefore, we don't teach with slides. We work with, in my opinion, the best college-level textbook of information security. Ross Anderson's [Security Engineering](https://www.cl.cam.ac.uk/~rja14/book.html) will provide most of the materials. The course is based on the Second Edition, but we will liberally pick from the third edition before we make the switch completely.
 
+This year, we will also be working with Serious Cryptography from J.P. Aumasson to get more in-depth coverage of cool areas. Also highly recommended. [Serious Cryptography: A Practical Introduction to Modern Encryption](https://www.amazon.com/Serious-Cryptography-Practical-Introduction-Encryption/dp/1593278268/)
+
 ## Lecture Plan
 
 We teach in blocks. Due to the fact that all teachers are security practitioners and have other professional obligations, we will adapt the schedule to our travel plans. This means that we will liberally turn lab timeslots into lectures and vice-versa. Apologies for the disturbance, but, this is a security class, right?
 
-### Introduction
+This year, based on the student feedback from the last year, we will invert the order of classes. So we will start with Cryptography basics (so that the labs don't get too far ahead of the class) and only then will cover protocols and Security basics. This is an experiment, so don't hesitate to let us know what you think.
+
+### Cryptography
+
+We will rely on Anderson
+
+[Security Engineering, 3rd edition, Chapter 5](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch5-oct12.pdf)
+
+For nitty-gritty details and excellent presentation of traditional algorithms, Menezes is still my preferred reference. **BEWARE**: It is almost 20 years old by now! 
+
+[Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
+
+### Security concepts and models
 
 * Definitions of basic terms
 * Security concepts and properties
@@ -27,11 +41,11 @@ Additional reading: [Opponent modelling](https://www.cl.cam.ac.uk/~rja14/Papers/
 
 ### Protocols 1
 
-First introduction into security protocols, so that we can start introducing Cryptography in the next block. We actually split the protocols block into two parts, and this is the easy one.
+First introduction into security protocols. Simple ones will be discussed during this lecture.
 
-Authentication, passwords, ...
+Authentication protocols, passwords, ...
 
-Reading: [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c03.pdf)
+Reading: [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c03.pdf) (and by now, you should have guessed that buying the book would be an excellent idea...)
 
 Additional Resources: 
 
@@ -41,23 +55,13 @@ Additional Resources:
 
 Note that the topic of attacks on car authentication is treated in the third edition chapter on [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch4-sep16.pdf) 
 
-### Cryptography
-
-We will rely on Anderson again (and by now, you should have guessed that buying the book would be an excellent idea...)
-
-[Security Engineering, 3rd edition, Chapter 5](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch5-oct12.pdf)
-
-For nitty-gritty details and excellent presentation of traditional algorithms, Menezes is still my preferred reference. **BEWARE**: It is almost 20 years old by now! 
-
-[Handbook of Applied Cryptography](http://cacr.uwaterloo.ca/hac/)
-
 ### Protocols 2 
 
 Reading - second half of the chapter: [Protocols](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c03.pdf)
 
 ### TLS & Family
 
-Unlike the above sections, the information about TLS provided by Security Engineering is bit lightweight. That is actually perfectly fine for a reference textbook, but we will rely on some additional details.
+Unlike the above sections, the information about TLS provided by Security Engineering is bit lightweight. That is actually perfectly fine for a reference textbook, but we will rely on some additional details available elsewhere.
 
 Please, consider the excellent resource below:
 
@@ -65,15 +69,16 @@ Please, consider the excellent resource below:
 
 [TLS 1.3 Anatomy](https://tls13.ulfheim.net/)
 
+Padding Oracles and other attacks in Practice: [Attacks on SSL](https://www.nccgroup.com/us/our-research/attacks-on-ssl/)
 
 ### GSM/3G/LTE Security Protocols
+This block will discuss the telco system security and its evolution from insecure-by-default through OK until today.
 
-(to be completed as we go)
+[Telecom System Security](https://www.cl.cam.ac.uk/~rja14/Papers/SEv2-c20.pdf)
 
 ### Blockchain and Cryptocurrencies 
 
 The class on crypto-currencies is based on "Mastering Bitcoin" from Andreas Antonopoulos. Obviously, we can't fit the whole book into a 90-minute long lecture, but the essentials of (bitcoin) blockchain are really well covered in the book and the text can still be recommended as the best introduction for undergraduate-level self study.
-
 
 ### Web Server Security
 
