@@ -12,6 +12,8 @@ I (Martin) don't like to use slides to convey complex and fragile information, w
 
 This year, we will also be working with Serious Cryptography from J.P. Aumasson to get more in-depth coverage of cool areas. Also highly recommended. [Serious Cryptography: A Practical Introduction to Modern Encryption](https://www.amazon.com/Serious-Cryptography-Practical-Introduction-Encryption/dp/1593278268/)
 
+Should you prefer video, here is the recording of (some) 2020 Lectures delivered over MS Teams: https://owncloud.cesnet.cz/index.php/s/19Avos2sF7L7njS
+
 ## Lecture Plan
 
 We teach in blocks. Due to the fact that all teachers are security practitioners and have other professional obligations, we will adapt the schedule to our travel plans. This means that we will liberally turn lab timeslots into lectures and vice-versa. Apologies for the disturbance, but, this is a security class, right?
